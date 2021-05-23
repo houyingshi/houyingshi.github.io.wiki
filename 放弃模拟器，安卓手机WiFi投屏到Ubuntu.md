@@ -8,9 +8,20 @@
 
 最后发现有一个scrcpy的软件，其不需要任何root权限，就可以通过 USB (或 TCP/IP) 连接、控制、显示安卓设备。其同时支持 GNU/Linux, Windows 和 macOS。
 
-安装scrcpy
+1.安装scrcpy
 ```
 apt install scrcpy
 ```
+2.打开开发者模式，并选中“USB调试”、“USB调试(安全设置)”；
 
+3.查看手机在局域网使用的ip地址；
+4.启用设备的网络 adb 功能
+```
+adb tcpip 5555
+```
+5.连接手机
+```adb connect 192.168.0.100:5555```
+6.将手机设备投影到电脑
+```scrcpy```
 
+虽然WiFi链接手机操作还可以，但是还是不如直接使用USB链接操作顺畅。
