@@ -4,3 +4,13 @@
 
 首先安装了wineHQ，但是安装微信之后，好多功能无法使用，只能放弃。
 
+我们知道wine并不是虚拟机，所以自然会想到是否有基于Linux的轻量级虚拟机制的安卓软件呢？结果发现有一个Anbox的软件，但是安装无法安装普通的apk软件；同时发现有一个基于类似原理的xdroid，但是在Ubuntu 20.10上无法打开安装的apk软件，只得放弃。
+
+最后发现有一个scrcpy的软件，其不需要任何root权限，就可以通过 USB (或 TCP/IP) 连接、控制、显示安卓设备。其同时支持 GNU/Linux, Windows 和 macOS。
+
+安装scrcpy
+```
+apt install scrcpy
+```
+
+
